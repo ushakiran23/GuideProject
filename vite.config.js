@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/GuideProject/'   // 👈 ADD THIS LINE
+  base: '/GuideProject/'   
 })
