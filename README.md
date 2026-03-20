@@ -1,16 +1,47 @@
-# React + Vite
+# SmartShield AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##  Project Overview
 
-Currently, two official plugins are available:
+This is a simple insurance management web application built using React and Vite.
+It allows users to view dashboard data, manage policies, check claims, and analyze risks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Features
 
-## React Compiler
+* Login page
+* Dashboard with basic overview
+* Policy management
+* Claims tracking
+* Risk analysis
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Tech Used
 
-## Expanding the ESLint configuration
+* React
+* Vite
+* Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  How to Run
+
+```bash
+npm install
+npm run dev
+```
+
+##  Deployment
+
+This project is deployed using GitHub Pages.
+
+## Structure
+
+* `src/components` → UI components
+* `src/pages` → All pages
+* `src/assets` → Images and icons
+* `App.jsx` → Main file
+* `main.jsx` → Entry point
+
+##  Workflow
+
+1. Open Login page
+2. Go to Dashboard
+3. Check Policies
+4. View Claims
+5. Analyze Risk
